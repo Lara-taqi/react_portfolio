@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/react_portfolio/static/css/main.7d83aea1.css",
+    "main.js": "/react_portfolio/static/js/main.72736757.js",
+    "static/js/453.c25f43ab.chunk.js": "/react_portfolio/static/js/453.c25f43ab.chunk.js",
+    "static/media/Free Photo _ High angle view of laptop and stationeries on blue background.jpg": "/react_portfolio/static/media/Free Photo _ High angle view of laptop and stationeries on blue background.efa367724d1f5ae3b863.jpg",
+    "static/media/Office desk working space - flat lay top view mockup photo of a working space with laptop _ Premium Photo.jpg": "/react_portfolio/static/media/Office desk working space - flat lay top view mockup photo of a working space with laptop _ Premium Photo.fd7555830a4dca906840.jpg",
+    "index.html": "/react_portfolio/index.html",
+    "main.7d83aea1.css.map": "/react_portfolio/static/css/main.7d83aea1.css.map",
+    "main.72736757.js.map": "/react_portfolio/static/js/main.72736757.js.map",
+    "453.c25f43ab.chunk.js.map": "/react_portfolio/static/js/453.c25f43ab.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7d83aea1.css",
+    "static/js/main.72736757.js"
+  ]
+}
